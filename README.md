@@ -9,4 +9,4 @@ Interactive NOT, AND, and OR logic gates simulation built in CircuitVerse
 * **NOT Gate:** Inverts the input (`0` → `1`, `1` → `0`)
 * **AND Gate:** Outputs `1` only when both inputs are `1`
 * **OR Gate:** Outputs `1` when at least one input is `1`
-![Basic Logic Gates Circuit](circuit-preview.png)
+![Basic Logic Gates Circuit](NOT ,AND,OR Gates.png)
